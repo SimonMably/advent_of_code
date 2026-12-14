@@ -1,11 +1,11 @@
-"https://adventofcode.com/2026/day/1"
+"""https://adventofcode.com/2026/day/1"""
 
 from collections import Counter
 
 def get_ids() -> list[int]:
     with open("day_1_input.txt", "r", encoding="utf-8") as f:
         ids: list[int] = [int(line.strip()) for line in f]
-        return ids
+    return ids
 
 def get_most_common() -> list[int]:
     # Uses collection.Counter.most_common(3) to retrieve the 3 most common numbers from list
